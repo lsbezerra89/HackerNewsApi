@@ -1,0 +1,28 @@
+
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Santander.HackerNewsApi", "Santander.HackerNewsApi\Santander.HackerNewsApi.csproj", "{A99B30B2-9B23-4F1A-8E4E-B2187B8E6F2D}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Santander.HackerNewsApi.Tests", "Santander.HackerNewsApi.Tests\Santander.HackerNewsApi.Tests.csproj", "{3E1840BA-B672-4ACA-8381-A00D1CB7E8F2}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{A99B30B2-9B23-4F1A-8E4E-B2187B8E6F2D}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{A99B30B2-9B23-4F1A-8E4E-B2187B8E6F2D}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{A99B30B2-9B23-4F1A-8E4E-B2187B8E6F2D}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{A99B30B2-9B23-4F1A-8E4E-B2187B8E6F2D}.Release|Any CPU.Build.0 = Release|Any CPU
+		{3E1840BA-B672-4ACA-8381-A00D1CB7E8F2}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{3E1840BA-B672-4ACA-8381-A00D1CB7E8F2}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{3E1840BA-B672-4ACA-8381-A00D1CB7E8F2}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{3E1840BA-B672-4ACA-8381-A00D1CB7E8F2}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal

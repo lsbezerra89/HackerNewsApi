@@ -1,0 +1,6 @@
+@Santander_HackerNewsApi_HostAddress = http://localhost:5169
+
+GET {{Santander_HackerNewsApi_HostAddress}}/api/stories/best?n=10
+Accept: application/json
+
+###
